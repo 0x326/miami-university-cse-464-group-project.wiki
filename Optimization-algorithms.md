@@ -5,7 +5,7 @@
 
 [Optimization algorithms]
 
-# Nonlinear optimization
+## Nonlinear optimization
 
 Types:
 
