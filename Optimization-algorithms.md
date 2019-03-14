@@ -3,7 +3,7 @@
 [Gradient descent]: https://en.wikipedia.org/wiki/Gradient_descent
 [Nelder–Mead method]: https://en.wikipedia.org/wiki/Nelder%E2%80%93Mead_method
 
-[Optimization algorithms]
+List of [optimization algorithms]
 
 ## Nonlinear optimization
 
@@ -11,6 +11,11 @@ Types:
 
 - [Hill climbing]
 - [Gradient descent]
+
+  - Pros:
+  - Cons:
+
+    - Requires f(x) to be differentiable
 
 Examples:
 
