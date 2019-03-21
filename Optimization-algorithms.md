@@ -7,6 +7,7 @@
 [Combinatorial optimization]: https://en.wikipedia.org/wiki/Combinatorial_optimization
 [Cross-entropy method]: https://en.wikipedia.org/wiki/Cross-entropy_method
 [Differential evolution]: https://en.wikipedia.org/wiki/Differential_evolution
+[Particle swarm optimization]: https://en.wikipedia.org/wiki/Particle_swarm_optimization
 
 List of [optimization algorithms]
 
@@ -42,6 +43,8 @@ Types:
   - Pros:
 
     - Does not require f(x) to be continuous
+
+- [Particle swarm optimization]
 
 Examples:
 
